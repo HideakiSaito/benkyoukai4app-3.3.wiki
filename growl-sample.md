@@ -1,3 +1,17 @@
+````
+### Redmine通知の個人設定
+# redmine_hostname:					REDMINEのURL固定
+# redmine_user:,redmine_password:	redmineのユーザのログインID、パスワード => redmineで利用するものです。
+# api_key:							redmineの個人設定画面からAPIキーを貼り付けてください。
+redmine_hostname: url
+redmine_user: ////
+redmine_password: ///
+api_key: ///
+
+
+
+````
+
 ```ruby
 
 ##"C:\Program Files\Growl for Windows\growlnotify.exe" sample
