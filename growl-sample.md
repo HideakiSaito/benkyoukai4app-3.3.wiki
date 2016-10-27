@@ -1,3 +1,5 @@
+```ruby
+
 ##"C:\Program Files\Growl for Windows\growlnotify.exe" sample
 ##http://kakakikikeke.blogspot.jp/2013/11/growlredmineruby.html
 require 'json'
@@ -137,3 +139,4 @@ if ticket_count == 0 then
   exit(0)
 end
 
+```
